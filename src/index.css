@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #10B981; /* Emerald */
+  --color-brand-secondary: #3B82F6; /* Blue */
+  --color-brand-bg: #0A0A0A; /* Deep Black */
+  --color-brand-surface: #121212; /* Dark Gray */
+  --color-brand-border: #262626; /* Subtle Border */
+  --color-brand-ink: #FFFFFF;
+  --color-brand-muted: #737373;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-ink antialiased font-sans;
+  }
+
+  /* Visible Grid Pattern */
+  .grid-pattern {
+    background-image: radial-gradient(var(--color-brand-border) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* Data Value Monospace */
+  .data-value {
+    @apply font-mono tracking-tighter;
+  }
+
+  /* Hardware Widget Feel */
+  .hardware-widget {
+    @apply bg-[#151619] border border-brand-border rounded-lg shadow-2xl relative overflow-hidden;
+  }
+
+  .hardware-widget::before {
+    content: '';
+    @apply absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-brand-primary/20 to-transparent;
+  }
+
+  /* Italic Serif for Headers */
+  .serif-header {
+    font-family: 'Georgia', serif;
+    @apply italic text-[10px] uppercase tracking-[0.2em] opacity-50;
+  }
+
+  /* Scanline Effect */
+  .scanline {
+    width: 100%;
+    height: 100px;
+    z-index: 10;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(16, 185, 129, 0.02) 50%, rgba(0, 0, 0, 0) 100%);
+    opacity: 0.1;
+    position: absolute;
+    bottom: 100%;
+    animation: scanline 10s linear infinite;
+  }
+
+  @keyframes scanline {
+    0% { bottom: 100%; }
+    100% { bottom: -100px; }
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-brand-border);
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-brand-primary);
+  }
+}
+
+.logo-gradient {
+  background: linear-gradient(135deg, #9333EA 0%, #22C55E 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #10B981 0%, #3B82F6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gradient {
+  border-image: linear-gradient(135deg, #10B981 0%, #3B82F6 100%) 1;
+}
+
+.glass-card {
+  @apply bg-brand-surface/80 backdrop-blur-md border border-brand-border;
+}

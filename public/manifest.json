@@ -1,0 +1,27 @@
+{
+  "name": "Nexcash - AI CFO",
+  "short_name": "Nexcash",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#10B981",
+  "description": "AI CFO for Indian MSMEs",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/png?seed=Nexcash&size=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/png?seed=Nexcash&size=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

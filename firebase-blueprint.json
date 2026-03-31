@@ -1,0 +1,61 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Stores user business settings and profile information.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "businessType": { "type": "string" },
+        "city": { "type": "string" },
+        "sector": { "type": "string" },
+        "monthlyAvgRevenue": { "type": "number" },
+        "role": { "type": "string", "enum": ["admin", "user"] }
+      },
+      "required": ["uid", "email", "businessType", "city", "sector"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Financial inflow or outflow record.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "amount": { "type": "number" },
+        "type": { "type": "string", "enum": ["inflow", "outflow"] },
+        "category": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "description": { "type": "string" }
+      },
+      "required": ["uid", "amount", "type", "date"]
+    },
+    "Invoice": {
+      "title": "Invoice",
+      "description": "Outstanding bill or payment request.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "clientName": { "type": "string" },
+        "amount": { "type": "number" },
+        "dueDate": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["pending", "paid", "overdue"] }
+      },
+      "required": ["uid", "clientName", "amount", "dueDate", "status"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "User profile document."
+    },
+    "/transactions/{transactionId}": {
+      "schema": "Transaction",
+      "description": "Individual financial transactions."
+    },
+    "/invoices/{invoiceId}": {
+      "schema": "Invoice",
+      "description": "Outstanding invoices."
+    }
+  }
+}

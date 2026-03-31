@@ -1,0 +1,18 @@
+Date,Description,Amount,Category,Type,Status
+2026-03-01,Zomato Sales Payout,45000.00,Sales,Income,Paid
+2026-03-02,Rent - Shop No 4,15000.00,Rent,Expense,Paid
+2026-03-03,Swiggy Sales Payout,32000.00,Sales,Income,Paid
+2026-03-05,Purchase: Premium Flour 50kg,8500.00,Raw Materials,Expense,Paid
+2026-03-07,Electricity Bill - Adani Power,4200.00,Utilities,Expense,Paid
+2026-03-10,Staff Salary - Rahul (Baker),18000.00,Salary,Expense,Paid
+2026-03-12,Counter Cash Sales,12500.00,Sales,Income,Paid
+2026-03-15,Purchase: Butter & Cream,5600.00,Raw Materials,Expense,Paid
+2026-03-18,Zomato Sales Payout,38000.00,Sales,Income,Paid
+2026-03-20,Water Bill - BMC,850.00,Utilities,Expense,Paid
+2026-03-22,Packaging Materials (Boxes/Bags),3200.00,Supplies,Expense,Paid
+2026-03-25,Swiggy Sales Payout,29000.00,Sales,Income,Paid
+2026-03-26,Staff Salary - Amit (Delivery),12000.00,Salary,Expense,Paid
+2026-03-27,Counter Cash Sales,15800.00,Sales,Income,Paid
+2026-03-28,Maintenance: Oven Repair,2500.00,Maintenance,Expense,Paid
+2026-03-29,Invoice #104 - Catering Order,25000.00,Sales,Income,Pending
+2026-03-30,Invoice #105 - Bulk Delivery,12000.00,Sales,Income,Pending
